@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Carmen y Juan Carlos">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+  <link rel="manifest" href="/site.webmanifest">
+  <title>Webs Diseño Gráfico siglo XIX</title>
+  <style>
+  
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "merriweather";
+      background:  
+        radial-gradient(circle at top left, rgb(139, 139, 139), transparent),
+        radial-gradient(circle at bottom right, rgb(194, 194, 194), transparent),
+        conic-gradient(from 45deg, rgb(85, 85, 85), rgb(101, 101, 101), rgb(125, 125, 125), rgb(3, 3, 3), rgb(31, 31, 31), rgb(214, 214, 214)),
+        linear-gradient(135deg, rgba(68, 68, 68, 0.5), rgba(7, 7, 7, 0.5));
+      background-size: 400% 400%;
+      animation: fondo-animado 15s linear infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    @keyframes fondo-animado {
+      0% { background-position: 0% 0%; }
+      50% { background-position: 100% 100%; }
+      100% { background-position: 0% 0%; }
+    }
+    
+    .marco {
+      background-image: url('img/marco.png');
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      width: 800px; /* Ajusta al tamaño real de tu marco.png */
+      height: 600px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contenido {
+      width: 75%;
+      max-width: 650px;
+      padding: 30px;
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    .contenido h1 {
+      font-family: "cinzel regular";
+      font-size: 20px;
+      margin-bottom: 5px;
+      color: #000;
+      text-shadow: 1px 1px 2px rgba(94, 93, 93, 0.5);
+      font-weight: bold;
+    }
+
+    .contenido p {
+      font-size: 14px;
+      margin-bottom: 10px;
+      color: #000;
+      font-weight: 700;
+      font-family: "cinzel regular"
+      
+    }
+
+    .contenido ol {
+      list-style-position: inside;
+      padding: 0;
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      margin: 0;
+      color: #000;
+    }
+
+    .contenido ol li {
+      width: 100%;
+      text-align: center;
+    }
+
+    .contenido a {
+      text-decoration: none;
+      color: #000;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .contenido a:hover {
+      color: #444;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="marco">
+    <div class="contenido">
+      <h1>Webs Diseño Editorial Siglo XIX</h1>
+      <p>Proyecto Carmen y Juan Carlos</p>
+      <ol>
+        <li><a href="https://rausr.com/blog/graphic-design-in-the-19th-century/" target="_blank">El diseño gráfico en el siglo XIX</a></li>
+        <li><a href="https://arthistoryarchive.com/arthistory/arts-and-crafts/" target="_blank">El movimiento de artes y oficios</a></li>
+        <li><a href="https://www.rit.edu/carycollection/?utm_source=chatgpt.com" target="_blank">Colección de Artes Gráficas de Cary</a></li>
+        <li><a href="https://www.typography-museum.gr/en/" target="_blank">Museo de tiopgrafía Yiannis & Eleni Garedakis</a></li>
+        <li><a href="https://letterformarchive.org/" target="_blank">Letterform Archive</a></li>
+        <li><a href="https://www.museumofprinting.org/" target="_blank">Museo tipografía Haverhill Massachusetts</a></li>
+        <li><a href="https://www.mainz.de/es/microsite/gutenberg-museum/Forschung_Sammlung_/Druckgeschichte" target="_blank">Museo Gutenberg de Maguncia</a></li>
+        <li><a href="https://www.bne.es/es/catalogos/bne-digital" target="_blank">Biblioteca Nacional de España</a></li>
+        <li><a href="https://www.vam.ac.uk/collections/books" target="_blank">Victoria andAlbert Museum</a></li>
+        <li><a href="https://archive.org/details/texts">Archivo de libros y textos Interned</a></li>
+      </ol>
+    </div>
+  </div>
+</body>
+</html>
+
